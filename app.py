@@ -70,20 +70,20 @@ IND_JWT_URL = (
 REGION_ACCOUNTS = {
     "IND": [
         {
-            "uid": os.getenv("IND_UID_1", "8541764577"),
-            "password": os.getenv("IND_PASS_1", "pikuu_SCX_NmbEGTdTywdE"),
+            "uid": os.getenv("IND_UID_1", "8573685529"),
+            "password": os.getenv("IND_PASS_1", "FOUK_BY_NR_Cr94q1mO"),
         },
         {
-            "uid": os.getenv("IND_UID_2", "8541764548"),
-            "password": os.getenv("IND_PASS_2", "pikuu_SCX_48zkB3PPVDhG"),
+            "uid": os.getenv("IND_UID_2", "8573685535"),
+            "password": os.getenv("IND_PASS_2", "FOUK_BY_NR_Z879FSQj"),
         },
         {
-            "uid": os.getenv("IND_UID_3", "8541764685"),
-            "password": os.getenv("IND_PASS_3", "pikuu_SCX_2QNVssHogDu1"),
+            "uid": os.getenv("IND_UID_3", "8573685533"),
+            "password": os.getenv("IND_PASS_3", "FOUK_BY_NR_gjvJJrrC"),
         },
         {
-            "uid": os.getenv("IND_UID_4", "8541764935"),
-            "password": os.getenv("IND_PASS_4", "pikuu_SCX_0BCSdJYHaUC2"),
+            "uid": os.getenv("IND_UID_4", "FOUK_BY_NR_Sf3A5VzQ"),
+            "password": os.getenv("IND_PASS_4", "FOUK_BY_NR_Sf3A5VzQ"),
         },
         {
             "uid": os.getenv("IND_UID_5", "8541778539"),
