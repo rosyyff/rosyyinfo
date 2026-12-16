@@ -344,17 +344,15 @@ def encrypt_aes(hex_data, key, iv):
 
 def make_headers(token):
     return {
-        "User-Agent": "UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)",
-        "Accept": "*/*",
-        "Accept-Encoding": "deflate, gzip",
-        "X-Ga-Sv": "1789534056",
-        "Authorization": f"Bearer {normalize_token(token)}",
-        "X-Ga": "v1 1",
-        "Releaseversion": RELEASE_VERSION,
-        "Content-Type": "application/octet-stream",
-        "X-Unity-Version": "2018.4.12f1",
-        "PlAy_VeR": "1.132.1",
-        "Ob_VeR": RELEASE_VERSION
+        'User-Agent': "Dalvik/2.1.0 (Linux; U; Android 9; ASUS_Z01QD Build/PI)",
+        'Connection': "Keep-Alive",
+        'Accept-Encoding': "gzip",
+        'Authorization': f"Bearer {token}",
+        'Content-Type': "application/x-www-form-urlencoded",
+        'Expect': "100-continue",
+        'X-Unity-Version': "2018.4.11f1",
+        'X-GA': "v1 1",
+        'ReleaseVersion': "OB55"
     }
 
 
@@ -389,8 +387,8 @@ def apis(encrypted_hex, region):
 def add_metadata(result, start_time):
     if not isinstance(result, dict):
         return result
-    result["Devloper"] = "XEROX_MODS"
-    result["Telegram"] = "SEXTYMODS"
+    result["Devloper"] = "ƁօωㅤƁօωㅤ୨ৎ"
+    result["Telegram"] = "mystic.chikuu"
     result["Time_Spne"] = f"{time.time() - start_time:.2f}s"
     result["Time"] = get_formatted_time()
     return result
