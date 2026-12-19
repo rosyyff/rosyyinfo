@@ -48,18 +48,18 @@ logger = logging.getLogger(__name__)
 # Configuration
 # ============================================================
 
-RELEASE_VERSION = "OB55"
+RELEASE_VERSION = "OB56"
 
 USER_AGENT = (
     "Dalvik/2.1.0 (Linux; U; Android 9; "
     "ASUS_Z01QD Build/PI)"
 )
 
-DEFAULT_KEY = "Yg&tc%DEuh6%Zc^8"
-DEFAULT_IV = "6oyZDr22E3ychjM%"
+DEFAULT_KEY = "4>!?DMF*4U+:T$.4"
+DEFAULT_IV = "tru1*eN!tIC.b}j~"
 
 IND_JWT_URL = (
-    "https://all-in-one-jwt.vercel.app/api/token"
+    "https://ff-jwt-api.lovable.app/api/public/token"
 )
 
 
@@ -70,20 +70,20 @@ IND_JWT_URL = (
 REGION_ACCOUNTS = {
     "IND": [
         {
-            "uid": os.getenv("IND_UID_1", "8573685529"),
-            "password": os.getenv("IND_PASS_1", "FOUK_BY_NR_Cr94q1mO"),
+            "uid": os.getenv("IND_UID_1", "8573688248"),
+            "password": os.getenv("IND_PASS_1", "FOUK_BY_NR_Sf3A5VzQ"),
         },
         {
-            "uid": os.getenv("IND_UID_2", "8573685535"),
-            "password": os.getenv("IND_PASS_2", "FOUK_BY_NR_Z879FSQj"),
+            "uid": os.getenv("IND_UID_2", "8573685533"),
+            "password": os.getenv("IND_PASS_2", "FOUK_BY_NR_gjvJJrrC"),
         },
         {
-            "uid": os.getenv("IND_UID_3", "8573685533"),
-            "password": os.getenv("IND_PASS_3", "FOUK_BY_NR_gjvJJrrC"),
+            "uid": os.getenv("IND_UID_3", "8400271038"),
+            "password": os.getenv("IND_PASS_3", "rosyy_F2HC_rosyy_PZS8"),
         },
         {
-            "uid": os.getenv("IND_UID_4", "FOUK_BY_NR_Sf3A5VzQ"),
-            "password": os.getenv("IND_PASS_4", "FOUK_BY_NR_Sf3A5VzQ"),
+            "uid": os.getenv("IND_UID_4", "8400271038"),
+            "password": os.getenv("IND_PASS_4", "rosyy_F2HC_rosyy_PZS8"),
         },
         {
             "uid": os.getenv("IND_UID_5", "8541778539"),
@@ -352,7 +352,7 @@ def make_headers(token):
         'Expect': "100-continue",
         'X-Unity-Version': "2018.4.11f1",
         'X-GA': "v1 1",
-        'ReleaseVersion': "OB55"
+        'ReleaseVersion': "OB56"
     }
 
 
@@ -387,8 +387,8 @@ def apis(encrypted_hex, region):
 def add_metadata(result, start_time):
     if not isinstance(result, dict):
         return result
-    result["Devloper"] = "ƁօωㅤƁօωㅤ୨ৎ"
-    result["Telegram"] = "mystic.chikuu"
+    result["Devloper"] = "XEROX_MODS"
+    result["Telegram"] = "SEXTYMODS"
     result["Time_Spne"] = f"{time.time() - start_time:.2f}s"
     result["Time"] = get_formatted_time()
     return result
@@ -463,3 +463,4 @@ if __name__ == "__main__":
         port=int(os.getenv("PORT", "1080")),
         threaded=True
     )
+    
