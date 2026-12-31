@@ -59,7 +59,7 @@ DEFAULT_KEY = "4>!?DMF*4U+:T$.4"
 DEFAULT_IV = "tru1*eN!tIC.b}j~"
 
 IND_JWT_URL = (
-    "https://ff-jwt-api.lovable.app/api/public/token"
+    "http://sk-ff-jwt-api.vercel.app/token"
 )
 
 
@@ -70,36 +70,36 @@ IND_JWT_URL = (
 REGION_ACCOUNTS = {
     "IND": [
         {
-            "uid": os.getenv("IND_UID_1", "8573688248"),
-            "password": os.getenv("IND_PASS_1", "FOUK_BY_NR_Sf3A5VzQ"),
+            "uid": os.getenv("IND_UID_1", "8650906603"),
+            "password": os.getenv("IND_PASS_1", "6A0CD7992D7F203E5337215E339858C3802EDED450C69B88DE216511AF9C3475"),
         },
         {
-            "uid": os.getenv("IND_UID_2", "8573685533"),
-            "password": os.getenv("IND_PASS_2", "FOUK_BY_NR_gjvJJrrC"),
+            "uid": os.getenv("IND_UID_2", "8650906411"),
+            "password": os.getenv("IND_PASS_2", "E02336557F242E08802E0CD48EFFFBB386C7E477C5B77416A14C3C223A76DFCC"),
         },
         {
-            "uid": os.getenv("IND_UID_3", "8400271038"),
-            "password": os.getenv("IND_PASS_3", "rosyy_F2HC_rosyy_PZS8"),
+            "uid": os.getenv("IND_UID_3", "8650906718"),
+            "password": os.getenv("IND_PASS_3", "AB2C880813E44B5E66C16EF0E138A96B0C7BC316922EAF257C30665D75C16C38"),
         },
         {
-            "uid": os.getenv("IND_UID_4", "8400271038"),
-            "password": os.getenv("IND_PASS_4", "rosyy_F2HC_rosyy_PZS8"),
+            "uid": os.getenv("IND_UID_4", "8650908133"),
+            "password": os.getenv("IND_PASS_4", "C234182E942CF4A4BC1939F46D9854EAFF77420A534673CA181AF007E3F69832"),
         },
         {
-            "uid": os.getenv("IND_UID_5", "8541778539"),
-            "password": os.getenv("IND_PASS_5", "pikuu_SCX_m30siAgJa9zx"),
+            "uid": os.getenv("IND_UID_5", "8650907918"),
+            "password": os.getenv("IND_PASS_5", "54A72617F670EA1839082EC079439540743A2F229C39492C5C4EAAF47609030B"),
         },
         {
-            "uid": os.getenv("IND_UID_6", "8541778542"),
-            "password": os.getenv("IND_PASS_6", "pikuu_SCX_7u3rrrluAMLj"),
+            "uid": os.getenv("IND_UID_6", "8650908950"),
+            "password": os.getenv("IND_PASS_6", "9B281D0F26E2675DE5E79A9DAA34341B96D6AB14BE2B6E3E14CC5BCE22C56C96"),
         },
         {
-            "uid": os.getenv("IND_UID_7", "8541765465"),
-            "password": os.getenv("IND_PASS_7", "pikuu_SCX_yl8C3mItRahW"),
+            "uid": os.getenv("IND_UID_7", "8650908373"),
+            "password": os.getenv("IND_PASS_7", "4B431B726CA9FF8D006663F9C46E75A89C48EF1818F06C3263C60661FCFE83C8"),
         },
         {
-            "uid": os.getenv("IND_UID_8", "8541791935"),
-            "password": os.getenv("IND_PASS_8", "pikuu_SCX_EX5agJKqlf8G"),
+            "uid": os.getenv("IND_UID_8", "8650916052"),
+            "password": os.getenv("IND_PASS_8", "7D2531BEFA71D7F7651088080CE8487E86E17C10FA3C9D31465FD3E96512600A"),
         },
     ],
     "OTHARS_SVR": [
@@ -463,4 +463,3 @@ if __name__ == "__main__":
         port=int(os.getenv("PORT", "1080")),
         threaded=True
     )
-    
